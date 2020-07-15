@@ -7,13 +7,14 @@ The code for Hydra can be found in this repo.
 
 Hyrda is coded in ADMB in a modular fashion to calculate:
 
-* Initial States
-* Recruitment
-* Predation mortality
-* Fishing mortality
-* Population dynamics
-* Health indices
-* Assessment
+* [Initial States](https://github.com/NOAA-EDAB/hydra_sim/wiki/Initial-States)
+* [Recruitment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Recruitment)
+* [Predation mortality](https://github.com/NOAA-EDAB/hydra_sim/wiki/Predation)
+* [Fishing mortality](https://github.com/NOAA-EDAB/hydra_sim/wiki/Fishing)
+* [Population dynamics](https://github.com/NOAA-EDAB/hydra_sim/wiki/Population-Dynamics)
+* [Health indices](https://github.com/NOAA-EDAB/hydra_sim/wiki/Health-Indices)
+* [Assessment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Assessment)
+
 
 Add figure here
 
