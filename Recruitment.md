@@ -1,4 +1,4 @@
-Recruitment is implement at the begining of the year and is calculated based on spawning stock biomass (SSB), the recruitment model, and uncertainty.
+Recruitment is implement at the begining of the year and is calculated based on spawning stock biomass (SSB), the recruitment model, and uncertainty. The number of individuals calculated as recruits enter the model in the smallest size class.
 
 ## Recruitment models
 
