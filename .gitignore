@@ -5,3 +5,5 @@
 
 # files
 *.Rproj
+*.html
+*.code-workspace

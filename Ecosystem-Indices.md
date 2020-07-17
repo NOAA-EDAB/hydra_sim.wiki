@@ -30,15 +30,15 @@ A suite of ecosystem indices calculated as annual time series. The indices are c
 ## Species categorization
 
 
-|Species|Predator or Prey|Planktivore or Piscivore|
+|Species|Predator or Prey|Complex|
 |---|---|---|
-|Spiny dogfish|Predator||
-|Winter skate|Predator||
+|Spiny dogfish|Predator|Elasmobranch|
+|Winter skate|Predator|Elasmobranch|
 |Goosefish|Predator|Piscivore|
 |Cod|Predator|Piscivore|
 |Silver Hake|Predator|Piscivore|
 |Herring|Prey|Planktivore|
 |Mackerel|Prey|Planktivore|
-|Haddock|Prey||
-|Yellowtail flounder|Prey||
-|Winter flounder|Prey||
+|Haddock|Prey|Benthivore|
+|Yellowtail flounder|Prey|Benthivore|
+|Winter flounder|Prey|Benthivore|
