@@ -27,7 +27,7 @@ Hydra is set up to allow the user to specify the values of the minimum and maxim
 
 ## Converting exploitation levels to fishing effort
 
-Hydra is 
+Hydra is  
 
 
 Dependent on input settings there are some slight changes to how discards are calculated.
