@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/NOAA-EDAB/hydra_sim/wiki/)
+* [Goals & Objectives](https://github.com/NOAA-EDAB/hydra_sim/wiki/Goals-and-Objectives)
 
 **Model Components**
 
