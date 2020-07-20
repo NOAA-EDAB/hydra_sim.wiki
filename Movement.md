@@ -1,1 +1,1 @@
-Provision are in place to deal with the migration and immigration of species from one area to another. However this aspect has not been developed.
+Provision are in place to deal with the migration (immigration and emigration) of species from one area to another. However this aspect has not been developed.

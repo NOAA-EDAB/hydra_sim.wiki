@@ -12,7 +12,8 @@ Hyrda is coded in ADMB in a modular fashion to calculate:
 * [Predation mortality](https://github.com/NOAA-EDAB/hydra_sim/wiki/Predation)
 * [Fishing mortality](https://github.com/NOAA-EDAB/hydra_sim/wiki/Fishing)
 * [Population dynamics](https://github.com/NOAA-EDAB/hydra_sim/wiki/Population-Dynamics)
-* [Survey Biomass](https://github.com/NOAA-EDAB/hydra_sim/wiki/Survey-Biomass)
+* [Survey biomass](https://github.com/NOAA-EDAB/hydra_sim/wiki/Survey-Biomass)
+* [Movement](https://github.com/NOAA-EDAB/hydra_sim/wiki/Movement)
 * [Health indices](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices)
 * [Assessment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Assessment)
 
@@ -24,4 +25,6 @@ Add figure here
 ## Data requirements
 
 Hydra requires a large about of input "data". They split into two separate files. Graphical representation of this input data can be found in the [hydradata](https://github.com/NOAA-EDAB/hydradata) package
+
+
 
