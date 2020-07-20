@@ -15,15 +15,21 @@ This process follows the following steps:
 
 ## Harvest control rule
 
+The figure below descibes a harvest control rule in which fishing effort is ramped down based on population size.
+
 Add figure. Describe
 
 If the proportion of biomass relative to virgin biomass exceeds a threshold (0.4 in the figure) then nothing changes. Exploitation continues at its current state since the population sizes are not being adversely impacted by fishing.
 
-If the proportion of biomass relative to virgin biomass falls below the threshold (0.4) but remains above the minimum threshold (0.2 in the figure) then exploitation is reduced linearly.
+If the proportion of biomass relative to virgin biomass falls below the upper threshold (0.4) but remains above the minimum threshold (0.1 in the figure) then exploitation is reduced linearly.
 
-If the proportion of biomass relative to virgin biomass falls below the the minimum threshold (0.2) then exploitation is further reduced. In addition any subsequent landings (in the years preceeding the next assessment) are considered discards. Therefore there is zero revenue obtained from the catch.
+If the proportion of biomass relative to virgin biomass falls below the minimum threshold (0.1) then exploitation remains fixed at this lower bound.
 
-Hydra is set up to allow the user to specify the values of the minimum and maximum exploitation levels and the minimum and maximum harvest control rule thresholds.
+In addition, if the proportion of biomass relative to virgin biomass falls below the baseline threshold (0.2) subsequent landings (in the years preceeding the next assessment) are considered discards. Therefore there is zero revenue obtained from the catch. See [Discarding](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices#Discarding) for more details
+
+Hydra is set up to allow the user to specify the values of the minimum and maximum exploitation levels and the minimum, maximum, and baseline harvest control rule thresholds.
+
+As a comparison, an alternative harvest control rule in which the effort is never changed is available.
 
 ## Converting exploitation levels to fishing effort
 
@@ -31,11 +37,20 @@ Hydra is an effort driven model. However, when interest centers on exploring the
 
 Fishing effort for a fleet  = Exploitation level / mean(catchabilities of species targeted by fleet)
 
+Changes in exploitation levels can be made in one of two ways:
+
+* System wide changes to exploitation level: All fleets in the model are impacted by the harvest control rule. The updated fishing effort for each fleet is based on the same level of exploitation and calculated as above.
+
+* Localized changes in exploitation level: Species complexes are associated with fleets. A fleet is associated with a species complex if it is considered the largest exploiter of the complex. Changes in fishing effort are made only to the fleet that primarily targets the species or the species complex that are experiencing overfishing. All other fleets continue to harvest at the current rate.
+
+Of course, there is not a one-to-one relationship between stock complex and fishing fleet. Assumptions were made. If there were a one-to-one relationship then management would be simplified greatly
 
 ## Discarding
 
+The discarding of landings is implemented in one of two ways depending on the type of management strategy.
 
-Dependent on input settings there are some slight changes to how discards are calculated.
+* Under a strategy of managing by species complex. Once the proportion of biomass to virgin biomass of a particular species complex falls below the baseline threshold of 20% all species in the complex are discarded
+* Under a strategy of managing by species complex but implementing "species protection". Once the proportion of biomass to virgin biomass of a particular species falls below the baseline threshold of 20% only the particular species in the complex are discarded. All others are landed until an addition species falls below the baseline threshold or the entire complex falls below the baseline threshold
 
 
 ### Footnotes

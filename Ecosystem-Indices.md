@@ -30,15 +30,15 @@ A suite of ecosystem indices are calculated as the model runs. These are output 
 ## Species categorization
 
 
-|Species|Predator or Prey|Complex|
-|---|---|---|
-|Spiny dogfish|Predator|Elasmobranch|
-|Winter skate|Predator|Elasmobranch|
-|Goosefish|Predator|Piscivore|
-|Cod|Predator|Piscivore|
-|Silver Hake|Predator|Piscivore|
-|Herring|Prey|Planktivore|
-|Mackerel|Prey|Planktivore|
-|Haddock|Prey|Benthivore|
-|Yellowtail flounder|Prey|Benthivore|
-|Winter flounder|Prey|Benthivore|
+|Species|Predator or Prey|Complex|Fishery|
+|---|---|---|---|
+|Spiny dogfish|Predator|Elasmobranch|Fixed Gear|
+|Winter skate|Predator|Elasmobranch|Fixed Gear|
+|Goosefish|Predator|Piscivore|Demersal|
+|Cod|Predator|Piscivore|Demersal|
+|Silver Hake|Predator|Piscivore|Demersal|
+|Herring|Prey|Planktivore|Pelagic|
+|Mackerel|Prey|Planktivore|Pelagic|
+|Haddock|Prey|Benthivore|Demersal|
+|Yellowtail flounder|Prey|Benthivore|Demersal|
+|Winter flounder|Prey|Benthivore|Demersal|
