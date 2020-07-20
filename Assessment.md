@@ -23,7 +23,11 @@ If the proportion of biomass relative to virgin biomass falls below the threshol
 
 If the proportion of biomass relative to virgin biomass falls below the the minimum threshold (0.2) then exploitation is further reduced. In addition any subsequent landings (in the years preceeding the next assessment) are considered discards. Therefore there is zero revenue obtained from the catch.
 
-Hydra is set up to allow the user to specify the values of the minimum and maximum exploitaion levels and the minimum and maximum harvest control rule thresholds.
+Hydra is set up to allow the user to specify the values of the minimum and maximum exploitation levels and the minimum and maximum harvest control rule thresholds.
+
+## Converting exploitation levels to fishing effort
+
+Hydra is 
 
 
 Dependent on input settings there are some slight changes to how discards are calculated.
