@@ -14,7 +14,7 @@ Hyrda is coded in ADMB in a modular fashion to calculate:
 * [Population dynamics](https://github.com/NOAA-EDAB/hydra_sim/wiki/Population-Dynamics)
 * [Survey biomass](https://github.com/NOAA-EDAB/hydra_sim/wiki/Survey-Biomass)
 * [Movement](https://github.com/NOAA-EDAB/hydra_sim/wiki/Movement)
-* [Health indices](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices)
+* [Ecosystem indices](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices)
 * [Assessment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Assessment)
 
 
