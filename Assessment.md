@@ -27,12 +27,18 @@ Hydra is set up to allow the user to specify the values of the minimum and maxim
 
 ## Converting exploitation levels to fishing effort
 
-Hydra is  
+Hydra is an effort driven model. However, when interest centers on exploring the effects of management procedures on the system as a whole, it is often convenient to express fishing in terms of exploitation. Exploitation is converted to fishing effort levels in the following way:
+
+Fishing effort for a fleet  = Exploitation level / mean(catchabilities of species targeted by fleet)
+
+
+## Discarding
 
 
 Dependent on input settings there are some slight changes to how discards are calculated.
 
 
+### Footnotes
 
 <sup>1</sup> Virgin biomass is calculated (for each species) by running the model in the absence of fishing for a set period of time  after which populations reach an equilibrium. These equilibrium values are then used as inputs to the model.
 
