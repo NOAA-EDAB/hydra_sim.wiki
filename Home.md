@@ -21,10 +21,9 @@ Hyrda is coded in ADMB in a modular fashion to calculate:
 Add figure here
 
 
-
 ## Data requirements
 
-Hydra requires a large about of input "data". They split into two separate files. Graphical representation of this input data can be found in the [hydradata](https://github.com/NOAA-EDAB/hydradata) package
+Hydra requires a large amount of input "data". They are split into two separate files. Graphical representation of this input data can be found in the [hydradata](https://github.com/NOAA-EDAB/hydradata) package
 
 
 

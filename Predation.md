@@ -1,0 +1,3 @@
+The underlying component of predation is the foodweb. The foodweb can be represented as a binary matrix defining predator prey relationships. With predators on one axis and prey on another, the cells of the matirx are filled with either 1's (representing predator eats prey) or 0's (they don't). See the [hydradata](https://github.com/NOAA-EDAB/hydradata/) package for a graphical representation of the foodweb.
+
+For each predator-prey interaction a size preference is applied based on the size of the predator to indicate 
