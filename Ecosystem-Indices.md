@@ -1,4 +1,4 @@
-A suite of ecosystem indices calculated as annual time series. The indices are calculated during the final time step of each year. These include:
+A suite of ecosystem indices are calculated as the model runs. These are output as annual time series. The indices are calculated during the final time step of each year. These include:
 
 * Simpson's diversity index - A measure of species richness (the number of species) and evenness (their relative abundance).
    + Based on population size (annual population is calculated as the mean number of individuals over the number of timesteps in a year)
