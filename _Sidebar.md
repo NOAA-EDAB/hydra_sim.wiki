@@ -10,6 +10,7 @@
 * [Predation](https://github.com/NOAA-EDAB/hydra_sim/wiki/Predation)
 * [Fishing](https://github.com/NOAA-EDAB/hydra_sim/wiki/Fishing)
 * [Population Dynamics](https://github.com/NOAA-EDAB/hydra_sim/wiki/Population-Dynamics)
+* [Survey Biomass](https://github.com/NOAA-EDAB/hydra_sim/wiki/Survey-Biomass)
 * [Ecosystem Indices](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices)
 * [Assessment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Assessment)
 
