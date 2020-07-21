@@ -5,7 +5,6 @@
 
 **Model Components**
 
-* [Data Sources](https://github.com/NOAA-EDAB/hydra_sim/wiki/Data-Sources)
 * [Initial States](https://github.com/NOAA-EDAB/hydra_sim/wiki/Initial-States)
 * [Recruitment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Recruitment)
 * [Predation](https://github.com/NOAA-EDAB/hydra_sim/wiki/Predation)
