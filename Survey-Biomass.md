@@ -6,3 +6,7 @@ The estimate of annual survey biomass is then the product of:
 * The catchability coefficient, q
 * Survey error (Gaussian or autoregressive)
 
+The average weight of species in each size class is determined by:
+    + midpoint of size class interval
+    + length/weight relationship
+    + size class intervals, length/weight parameters (input data)
