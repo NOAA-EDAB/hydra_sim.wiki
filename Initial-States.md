@@ -10,4 +10,7 @@ This calibration stage is achieved by running the model deterministically.
 
 ## Starting conditions
 
-The model also need to commence from appropriate starting conditions. Virgin biomass is required for any managenment procedure and is calculated by running the calibrated model for a length of time such that populations reach an equilibium. The population sizes at equilibrium serve as both a place to start simulations under fishing and also as a reference point in which to compare the state of the system during a period of fishing.
+The model also need to commence from appropriate starting conditions. Virgin biomass is required for any management procedure and is calculated by running the calibrated model for a length of time such that populations reach an equilibium. The population sizes at equilibrium serve as both a place to start simulations under fishing and also as a reference point in which to compare the state of the system during a period of fishing.
+
+
+[next -> Recruitment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Recruitment)

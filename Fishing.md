@@ -13,3 +13,5 @@ To achieve this, additional information is required for each fleet
 
 Each fishing fleet acts independently of one another. Each fleet has different species selectivities, species catchabilities, effort, and species discard and survival probabilities.
 
+[next -> Population Dynamics](https://github.com/NOAA-EDAB/hydra_sim/wiki/Population-Dynamics)
+

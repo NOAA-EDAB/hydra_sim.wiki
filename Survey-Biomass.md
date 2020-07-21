@@ -10,3 +10,6 @@ The average weight of species in each size class is determined by:
     + midpoint of size class interval
     + length/weight relationship
     + size class intervals, length/weight parameters (input data)
+    
+    
+[next -> Movement](https://github.com/NOAA-EDAB/hydra_sim/wiki/Movement)

@@ -23,3 +23,5 @@ The number of time steps (within a year) in the model is calculated from:
 ## Size class intervals
 
 
+
+[next -> Survey Biomass](https://github.com/NOAA-EDAB/hydra_sim/wiki/Survey-Biomass)

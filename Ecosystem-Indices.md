@@ -42,3 +42,5 @@ A suite of ecosystem indices are calculated as the model runs. These are output 
 |Haddock|Prey|Benthivore|Demersal|
 |Yellowtail flounder|Prey|Benthivore|Demersal|
 |Winter flounder|Prey|Benthivore|Demersal|
+
+[next -> Assessment](https://github.com/NOAA-EDAB/hydra_sim/wiki/Assessment)

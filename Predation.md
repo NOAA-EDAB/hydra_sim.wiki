@@ -8,3 +8,4 @@ There are several components required to estimate M2:
     + Gastric evacuation rate as a function of temperature
     + Mean stomach weight of predator
 
+[next -> Fishing](https://github.com/NOAA-EDAB/hydra_sim/wiki/Fishing)
