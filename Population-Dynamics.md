@@ -12,6 +12,7 @@ Recruits that enter the initial size class are included in the population during
 Growth rates are scaled such that a species can only grow into an adjacent size class interval during a model timestep. For example species are NOT permitted to grow from the smallest size class to the largest in a single time step. The model is scaled to the fastest growing fish.
 
 The probability of a species growing from one size class to another size class is a function of:
+
     + growth type (exponential, Von Bertalanfy)
     + upper bound of size class interval
     + growth parameters (input data) 
