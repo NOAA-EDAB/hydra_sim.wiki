@@ -13,9 +13,9 @@ Growth rates are scaled such that a species can only grow into an adjacent size 
 
 The probability of a species growing from one size class to another size class is a function of:
 
-    + growth type (exponential, Von Bertalanfy)
-    + upper bound of size class interval
-    + growth parameters (input data) 
+    * growth type (exponential, Von Bertalanfy)
+    * upper bound of size class interval
+    * growth parameters (input data) 
     
 The number of time steps (within a year) in the model is calculated from:
     + growth probabilities
