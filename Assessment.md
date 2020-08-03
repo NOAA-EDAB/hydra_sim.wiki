@@ -17,7 +17,7 @@ This process follows the following steps:
 
 The figure below descibes a harvest control rule in which fishing effort is ramped down based on population size.
 
-Add figure. Describe
+![Harvest control rule](images/Hydra-HCR.png)
 
 If the proportion of biomass relative to virgin biomass exceeds a threshold (0.4 in the figure) then nothing changes. Exploitation continues at its current state since the population sizes are not being adversely impacted by fishing.
 
