@@ -19,17 +19,17 @@ The figure below descibes a harvest control rule in which fishing effort is ramp
 
 ![Harvest control rule](images/Hydra-HCR.png)
 
-If the proportion of biomass relative to virgin biomass exceeds a threshold (0.4 in the figure) then nothing changes. Exploitation continues at its current state since the population sizes are not being adversely impacted by fishing.
+If the proportion of biomass relative to virgin biomass exceeds a threshold (horizontal blue line) then nothing changes. Exploitation continues at its current state since the population is not being adversely impacted by fishing.
 
-If the proportion of biomass relative to virgin biomass falls below the upper threshold (0.4) but remains above the minimum threshold (0.1 in the figure) then exploitation is reduced linearly.
+If the proportion of biomass relative to virgin biomass falls below the threshold (the Trigger Point) but remains above the minimum threshold then exploitation is reduced linearly.
 
-If the proportion of biomass relative to virgin biomass falls below the minimum threshold (0.1) then exploitation remains fixed at this lower bound.
+If the proportion of biomass relative to virgin biomass falls below the minimum threshold then exploitation remains fixed at this lower bound.
 
-In addition, if the proportion of biomass relative to virgin biomass falls below the baseline threshold (0.2) subsequent landings (in the years preceeding the next assessment) are considered discards. Therefore there is zero revenue obtained from the catch. See [Discarding](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices#Discarding) for more details
+In addition, if the proportion of biomass relative to virgin biomass falls below a baseline threshold (currently set at 0.2) subsequent landings (in the years preceeding the next assessment) are considered discards. Therefore there is zero revenue obtained from the catch. See [Discarding](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices#Discarding) for more details
 
 Hydra is set up to allow the user to specify the values of the minimum and maximum exploitation levels and the minimum, maximum, and baseline harvest control rule thresholds.
 
-As a comparison, an alternative harvest control rule in which the effort is never changed is available.
+The model allows for an alternative harvest control rule in which the exploitation rate remains constant regardless of population size.
 
 ## Converting exploitation levels to fishing effort
 
