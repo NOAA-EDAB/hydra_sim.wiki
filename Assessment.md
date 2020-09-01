@@ -10,7 +10,7 @@ This process follows the following steps:
 * An assessment year is identified
 * The mean annual survey biomass is calculated (for each [species](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices#species-categorization) and [complex](https://github.com/NOAA-EDAB/hydra_sim/wiki/Ecosystem-Indices#species-categorization)) over the years following the last assessment
 * These values are then divided by the virgin biomass. This measure is the proportion of biomass in the system relative to an unfished system.
-* A [harvest control rule](https://github.com/NOAA-EDAB/hydra_sim/wiki/Assessment#Harvest-control-rule) is then applied which adjusts the level of Exploitation for the fleets in the model
+* A [harvest control rule](https://github.com/NOAA-EDAB/hydra_sim/wiki/Assessment#Harvest-control-rule) is then applied which adjusts the level of exploitation for the fleets in the model
 * The model continues to run until the next assessment year is identified and the process continues
 
 ## Harvest control rule
@@ -41,7 +41,7 @@ Changes in exploitation levels can be made in one of two ways:
 
 * System wide changes to exploitation level: All fleets in the model are impacted by the harvest control rule. The updated fishing effort for each fleet is based on the same level of exploitation and calculated as above.
 
-* Localized changes in exploitation level: Species complexes are associated with fleets. A fleet is associated with a species complex if it is considered the largest exploiter of the complex. Changes in fishing effort are made only to the fleet that primarily targets the species or the species complex that are experiencing overfishing. All other fleets continue to harvest at the current rate.
+* Localized changes in exploitation level: Species complexes are associated with fleets. A fleet is associated with a species complex if it is considered the largest exploiter of the complex. Species are still caught by multiple fleets. When a species/complex becomes depleted, management actions (changes in fishing effort) only impact the fleet that primarily targets the species or the species complex that are experiencing depletion. All other fleets continue to harvest at the current rate.
 
 Of course, there is not a one-to-one relationship between stock complex and fishing fleet. Assumptions were made. If there were a one-to-one relationship then management would be simplified greatly
 
