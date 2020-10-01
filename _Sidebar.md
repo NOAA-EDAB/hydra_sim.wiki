@@ -2,8 +2,8 @@
 
 * [Home](https://github.com/NOAA-EDAB/hydra_sim/wiki/)
 * [Goals & Objectives](https://github.com/NOAA-EDAB/hydra_sim/wiki/Goals-and-Objectives)
-* [Species in model](https://github.com/NOAA-EDAB/hydra_sim/wiki/Species-Model)
-* [Fishing fleets in model](https://github.com/NOAA-EDAB/hydra_sim/wiki/Fleets-Model)
+* [Species](https://github.com/NOAA-EDAB/hydra_sim/wiki/Species-included-in-the-Model)
+* [Fishing fleets](https://github.com/NOAA-EDAB/hydra_sim/wiki/Fleets-included-in-the-Model)
 
 **Model Components**
 
