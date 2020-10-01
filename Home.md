@@ -1,4 +1,4 @@
-Hydra is a length-based multispecies, multifleet, spatial model designed to provide simulated data for performance testing of simpler (non-size structured) multispecies assessment models and managemnet procedures for the Northeast US Continental Shelf.
+Hydra is a length-based [multispecies](https://github.com/NOAA-EDAB/hydra_sim/wiki/Species-included-in-the-Model), [multifleet](https://github.com/NOAA-EDAB/hydra_sim/wiki/Fleets-included-in-the-Model), spatial model designed to provide simulated data for performance testing of simpler (non-size structured) multispecies assessment models and managemnet procedures for the Northeast US Continental Shelf.
 
 This wiki is intended to describe the inner workings of Hydra.
 The code for Hydra can be found in this repo.
